@@ -1,0 +1,12 @@
+{
+  "name": "afb-financial-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run railway-function.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.89.0"
+  }
+}
