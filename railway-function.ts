@@ -1,4 +1,4 @@
-import { createClient as serverDependency } from "@supabase/supabase-js@2.89.0";
+import { createClient as serverDependency } from "@supabase/supabase-js";
 function unpack(b64) {
  const abc="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",bytes=[];
  for(let i=0;i<b64.length;i+=4){const a=abc.indexOf(b64[i]),b=abc.indexOf(b64[i+1]),c=b64[i+2]==="="?0:abc.indexOf(b64[i+2]),d=b64[i+3]==="="?0:abc.indexOf(b64[i+3]);bytes.push((a<<2)|(b>>4));if(b64[i+2]!=="=")bytes.push(((b&15)<<4)|(c>>2));if(b64[i+3]!=="=")bytes.push(((c&3)<<6)|d)}
